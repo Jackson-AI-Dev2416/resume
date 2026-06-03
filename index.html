@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jackson (CleverStar) - Staff Software Engineer Portfolio</title>
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --accent-color: #38bdf8;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        header {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            border-bottom: 1px solid #334155;
+            padding-bottom: 40px;
+        }
+        .profile-img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid var(--accent-color);
+        }
+        .header-text h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            color: var(--text-main);
+        }
+        .header-text .subtitle {
+            font-size: 1.2rem;
+            color: var(--accent-color);
+            margin: 5px 0 15px 0;
+            font-weight: 600;
+        }
+        .links a {
+            color: var(--text-muted);
+            text-decoration: none;
+            margin-right: 15px;
+            font-size: 0.95rem;
+            transition: color 0.3s;
+        }
+        .links a:hover {
+            color: var(--accent-color);
+        }
+        section {
+            margin-top: 40px;
+        }
+        h2 {
+            font-size: 1.8rem;
+            color: var(--accent-color);
+            border-left: 4px solid var(--accent-color);
+            padding-left: 10px;
+            margin-bottom: 20px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background-color: var(--card-bg);
+            padding: 25px;
+            border-radius: 8px;
+            border: 1px solid #334155;
+        }
+        .card h3 {
+            margin-top: 0;
+            color: var(--text-main);
+        }
+        .badge {
+            background-color: #0284c7;
+            color: white;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            margin-right: 5px;
+            display: inline-block;
+            margin-bottom: 5px;
+        }
+        ul {
+            padding-left: 20px;
+            color: var(--text-muted);
+        }
+        li {
+            margin-bottom: 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img src="myavatar.png" alt="Jackson Profile" class="profile-img">
+            <div class="header-text">
+                <h1>Jackson <span style="font-size: 1.5rem; color: var(--text-muted);">(CleverStar)</span></h1>
+                <div class="subtitle">Staff Software Engineer | Mobile & Full-Stack Expert</div>
+                <div class="links">
+                    <a href="mailto:jackson.aidev.cs@gmail.com">📩 jackson.aidev.cs@gmail.com</a>
+                    <a href="https://github.com/Jackson-AI-Dev2416" target="_blank">🐙 GitHub</a>
+                    <a href="https://reddit.com/user/Dependent_Camp2926" target="_blank">💬 u/Dependent_Camp2926</a>
+                </div>
+            </div>
+        </header>
+
+        <section id="about">
+            <h2>About Me</h2>
+            <p>M.S. in Software Engineering from a top-tier IT university in China. Specialized in architecture design and cross-platform mobile solutions. I combine deep engineering expertise in <strong>Expo, React Native, and React</strong> with advanced workflows using <strong>AI/LLM coding agents</strong> to maximize delivery velocity and product quality in fast-paced startup environments.</p>
+        </section>
+
+        <section id="experience">
+            <h2>Core Projects</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Cross-Platform Mobile Ecosystem</h3>
+                    <span class="badge">Expo</span><span class="badge">React Native</span><span class="badge">TypeScript</span>
+                    <ul>
+                        <li>Led technical architecture for high-traffic consumer mobile applications, optimizing rendering performance and startup time.</li>
+                        <li>Built high-retention onboarding and user engagement features using data-driven UI/UX components.</li>
+                        <li>Implemented native modules and unified state management patterns across Android/iOS.</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Full-Stack Web & AI Prototyping</h3>
+                    <span class="badge">React</span><span class="badge">Next.js</span><span class="badge">Python</span><span class="badge">SQL</span>
+                    <ul>
+                        <li>Developed responsive, scalable web applications utilizing React/Next.js and robust backend frameworks.</li>
+                        <li>Integrated LLM/AI coding practices to accelerate MVP feature discovery and cross-functional experiments.</li>
+                        <li>Designed secure, transactional databases and API gateways suited for high-trust application domains.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>Technical Stack</h2>
+            <div class="card">
+                <p><strong>Mobile:</strong> Expo, React Native, Flutter, Kotlin</p>
+                <p><strong>Web & Backend:</strong> React, Next.js, Angular, Vue, PHP, Python, SQL</p>
+                <p><strong>AI & Productivity:</strong> LLM Coding Agents, Prompt Engineering, CI/CD Automation</p>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
